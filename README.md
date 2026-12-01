@@ -65,7 +65,7 @@ harsh = {
 | **DashCart** | Campus commerce platform with a Gemini tool-calling shopping agent, product recommendations and live delivery tracking across 4 apps | Next.js, Gemini, MongoDB, Python |
 | **[Prepora](https://github.com/Harsh-Tandel27/prepora)** | Voice mock interviews with LLM-generated questions, a TF-IDF question recommender and a speech-quality scorer | Next.js, Python, scikit-learn, Firebase |
 | **[Self-Healing Agent](https://github.com/Harsh-Tandel27/self-heal)** | Agent that monitors a simulated store and fixes issues on its own, with a live dashboard | Next.js, Python, Groq |
-| **[LogiX](https://github.com/Harsh-Tandel27/NMIMS_CC)** | Agentic logistics platform that predicts shipment disruptions and recommends interventions | TypeScript |
+| **LogiX** <br><sub>NMIMS hackathon</sub> | Agentic logistics platform that predicts shipment disruptions and recommends interventions | TypeScript |
 | **[Face-Flex](https://github.com/Harsh-Tandel27/Face-Flex)** | Attendance system that recognises students live from a webcam using a trained LBPH face-recognition model | Python, OpenCV, Tkinter, MySQL |
 
 ---
