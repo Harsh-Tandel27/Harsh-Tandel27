@@ -97,23 +97,6 @@ harsh = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh-Tandel27&bg_color=0d1117&color=58A6FF&line=1f6feb&point=58A6FF&area_color=1f6feb&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%"/>
-
-<p>
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsh-Tandel27&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1f6feb&text_color=C9D1D9" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-Tandel27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-</p>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Harsh-Tandel27&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
-
-</div>
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer"/>
